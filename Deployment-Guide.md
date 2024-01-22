@@ -167,7 +167,7 @@ Then, deploy your app from your local machine with the following:
     cat /var/log/nginx/error.log
 
 
-for more details <a herf="https://medium.com/@KerrySheldon/ec2-exercise-1-6-deploy-a-rails-app-to-an-ec2-instance-using-capistrano-3485238e4a4a">visit</a>
+for more details [visit](https://medium.com/@KerrySheldon/ec2-exercise-1-6-deploy-a-rails-app-to-an-ec2-instance-using-capistrano-3485238e4a4a)
 
 #
 
@@ -246,4 +246,4 @@ for more details <a herf="https://medium.com/@KerrySheldon/ec2-exercise-1-6-depl
 
     /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -m ec2 -a status
 
-for more details <a herf="https://copyprogramming.com/howto/shell-aws-cloudwatch-agent-ubuntu-code-example">visit</a>
+for more details [visit](https://copyprogramming.com/howto/shell-aws-cloudwatch-agent-ubuntu-code-example)
