@@ -35,6 +35,7 @@ This will create `Capfile` and `config/deploy.rb` and `config/deploy/production.
 
     set :application, "[YOUR-APPLICATION-NAME]"
     set :repo_url, "git@github.com:[your-github-username]/[your-github-reponame].git"
+    set :deploy_to, '/home/ubuntu/[YOUR-APPLICATION-NAME]'
     append :linked_files, "config/database.yml", 'config/master.key'
     append :linked_dirs, "log", "tmp/pids", "tmp/cache", "tmp/sockets", "public/system", "storage"
     set :rbenv_ruby, '[your-ruby-version]'
