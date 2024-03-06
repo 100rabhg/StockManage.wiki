@@ -78,7 +78,8 @@ This will create `Capfile` and `config/deploy.rb` and `config/deploy/production.
 ## CREATE Deploy Directory
 
     mkdir [YOUR-APPLICATION-NAME]
-    cd [YOUR-APPLICATION-NAME]
+    cd [YOUR-APPLICATION-NAME]'
+    mkdir shared
     mkdir shared/config
     cat > master.key
 
