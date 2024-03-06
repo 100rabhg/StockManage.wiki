@@ -48,7 +48,7 @@ This will create `Capfile` and `config/deploy.rb` and `config/deploy/production.
     set :ssh_options, {
        keys: %w([absolute-path-to-your-ec2-key-pair-file]),
        forward_agent: true,
-       user: '[instance_username]'
+       user: '[instance_username]',
        auth_methods: %w(publickey)
     }
 
